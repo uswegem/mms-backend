@@ -3,6 +3,8 @@
 import yaml
 from copy import deepcopy
 
+import utils.transport
+import utils.session
 PROBLEM = {"$ref": "#/components/schemas/ProblemDetails"}
 ERR = {
     "401": {"$ref": "#/components/responses/Unauthorized"},
